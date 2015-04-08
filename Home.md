@@ -31,6 +31,8 @@ CTRL + p ->
 Install Package Control, then CTRL + Shift + P, Install package -> emmet
 div#container>ul->li.homework-special*3 then type tab
 
+[Emmet Cheat Sheet](http://docs.emmet.io/cheat-sheet/)
+
 ##Pretty JSON
 CTRL + Shift + P -> Install package -> pretty json
 Usage = CTRL + ALT + J
