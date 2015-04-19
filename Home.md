@@ -32,9 +32,9 @@ CTRL + p ->
 * First install jshint using `sudo npm install -g jshint`
 * Install JSHint Gutter using Package Control.
 * Shortcut : `CTRL + SHIFT + J`
-* For node related files to avoid false positives (eg : require not defined), use the below code in the beginning of the file
->`/*jslint node: true */`
->`"use strict";`
+* For node related files to avoid false positives (eg : require not defined), use the below code in the beginning of the file  
+`/*jslint node: true */`  
+`"use strict";`  
 
 ##Emmet
 Install from Package Control, then CTRL + Shift + P, Install package -> emmet
